@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Discharge Orchestrator</title>
+<meta name="claude:search" content="A short bilingual project page, in English and Traditional Chinese, about an AI agent team that plans a hospital discharge. A drawing shows a charge nurse handing tasks to helper agents, a checker catching a mistake, and a nurse approving before the patient goes home. Also called a project summary or portfolio page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text&family=Inter:wght@400;600&family=Noto+Sans+TC:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1416);--ink:light-dark(#14161a,#e7eef0);--teal:light-dark(#0b5d63,#5cc3c9);--soft:light-dark(#e6f1f1,#13252a);--rule:light-dark(#d5dcdd,#2a3a3e);--warn:light-dark(#b3261e,#ff8a80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,"Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Libre Caslon Text","Noto Sans TC",Georgia,serif;font-weight:400;line-height:1.08;margin:0 0 .4em}
+h1{font-size:clamp(34px,6vw,52px)}h2{font-size:clamp(26px,4vw,36px)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+p{max-width:68ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--teal);color:#fff;padding:14px 0}
+header .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;font-size:15px}
+header a{color:#fff;font-weight:600}
+.hero{padding:40px 0 10px}
+.tag{color:var(--teal);font-weight:600;font-size:15px;margin:0 0 8px}
+figure{margin:24px 0 0;background:var(--soft);border-radius:14px;padding:12px}
+figure svg{width:100%;height:auto;display:block}
+figcaption{font-size:14px;padding:6px 6px 0;opacity:.8}
+</style>
+<header><div class="wrap"><span>Han Yu (Heidi) Wang · AI safety for care settings</span><a href="#zh">繁體中文 ↓</a></div></header>
+
+<section class="hero" id="en"><div class="wrap">
+<p class="tag">Project · Agent orchestration</p>
+<h1>An AI team that plans a hospital discharge, and a nurse who signs off</h1>
+<p>Going home from the hospital means new pills, follow-up visits, and teaching the patient and family. Miss one step and the patient can end up back in the ER. I built a small team of AI helpers that splits this work up, checks it, and never sends anything home without a nurse's yes.</p>
+<figure><svg id="pic-en" viewBox="0 0 900 430" role="img" aria-label="Drawing of the discharge agent team"></svg>
+<figcaption>Drawing: the charge nurse hands out the work, the checker catches the miss, a nurse approves.</figcaption></figure>
+</div></section>
+
+<style>
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px;padding:36px 0}
+.box h3{font-size:19px;margin:0 0 6px;color:var(--teal)}
+.box p{margin:0}
+.line{border-top:1px solid var(--rule);padding:22px 0}
+.line b{color:var(--teal)}
+.limit b{color:var(--warn)}
+</style>
+<div class="wrap">
+<div class="cols">
+<div class="box"><h3>Everyday comparison</h3><p>Think of a charge nurse on discharge day. She hands the pharmacist the med list, the clerk the appointments, and the bedside nurse the teaching. Then she checks everything before the patient leaves. My orchestrator does the same with AI helpers.</p></div>
+<div class="box"><h3>What it does</h3><p>Three helpers work at the same time. A separate checker reads their work. When it finds a mistake, it sends only that piece back to be fixed. Risky choices go to a human, never auto-approved. Each helper sees only what it needs, and every step is logged.</p></div>
+</div>
+<p class="line"><b>Result:</b> on a practice case, the checker caught a missed blood test for a new blood thinner, and the helper fixed it before a nurse ever saw the plan.</p>
+<p class="line limit"><b>Limits:</b> made-up patient only, not medical advice. The helpers follow fixed rules for now; a real version would put an AI model inside each one, with the same checker and human approval around it.</p>
+<p class="line"><b>Where I'm heading:</b> I was a nurse before I built software. I've done real discharges, and I know where the handoffs break. Next I'm testing AI agents that pass work between each other in hospitals and care robots, where one dropped step hurts a person.</p>
+</div>
+
+<style>
+.zh{background:var(--soft);padding:10px 0 30px;margin-top:20px}
+.zh figure{background:var(--bg)}
+.zh body,.zh p{font-family:"Noto Sans TC",Inter,sans-serif}
+</style>
+<section class="zh" id="zh" lang="zh-Hant"><div class="wrap">
+<p class="tag" style="margin-top:30px">專案・代理人協作（Agent orchestration）</p>
+<h1>一支規劃出院的 AI 團隊，最後由護理師簽核</h1>
+<p>出院代表新的藥、回診，還要教病人和家屬。漏掉一步，病人可能又回到急診。我做了一個小小的 AI 助手團隊，把這些工作分開做、互相檢查，而且沒有護理師點頭，什麼都不會送到病人手上。</p>
+<figure><svg id="pic-zh" viewBox="0 0 900 430" role="img" aria-label="出院代理人團隊示意圖"></svg>
+<figcaption>示意圖：護理組長分派工作，檢查員抓到遺漏，護理師核准。</figcaption></figure>
+<div class="cols">
+<div class="box"><h3>生活中的比喻</h3><p>想像出院那天的護理組長。她把藥單交給藥師、預約交給書記、衛教交給床邊護理師，病人離開前再全部檢查一遍。我的協作程式用 AI 助手做同樣的事。</p></div>
+<div class="box"><h3>它做什麼</h3><p>三個助手同時工作，另一個檢查員看他們的成果。發現錯誤時，只把那一部分退回修正。有風險的決定一定交給人，不會自動放行。每個助手只看得到自己需要的資料，每一步都有紀錄。</p></div>
+</div>
+<p class="line"><b>結果：</b>在練習案例中，檢查員抓到新的抗凝血藥漏排了抽血，助手在護理師看到計畫前就修好了。</p>
+<p class="line limit"><b>限制：</b>只用虛構病人，非醫療建議。目前助手照固定規則運作；真實版本會在每個助手裡放入 AI 模型，外面一樣有檢查員和人工核准。</p>
+<p class="line"><b>下一步：</b>我寫程式之前是護理師，做過真正的出院，知道交接最容易在哪裡斷掉。接下來我要測試在醫院和照護機器人裡互相交接工作的 AI 代理人，在那裡漏掉一步就會傷到人。</p>
+</div></section>
+
+<style>
+footer{background:var(--teal);color:#fff;padding:26px 0;font-size:15px}
+footer a{color:#fff;font-weight:600}
+footer p{margin:4px 0}
+</style>
+<footer><div class="wrap">
+<p>Contact / 聯絡：GitHub <a href="https://github.com/HW0006">@HW0006</a></p>
+<p>Credits / 致謝：built with Python and pytest. / 使用 Python 與 pytest。</p>
+<p>© 2026-12-15 Han Yu (Heidi) Wang. Page text licensed CC BY 4.0. / 本頁文字以 CC BY 4.0 授權。</p>
+</div></footer>
+
+<script>
+{
+const L={
+en:{lead:"Charge nurse",leadS:"(orchestrator)",a:"Pharmacist helper",aS:"checks the pills",b:"Clerk helper",bS:"books visits & labs",c:"Teaching helper",cS:"English + 中文",chk:"Checker",chkS:"\"You forgot the blood test!\"",back:"sent back to fix",gate:"Nurse approves",home:"Patient goes home"},
+zh:{lead:"護理組長",leadS:"（協調者）",a:"藥師助手",aS:"核對用藥",b:"書記助手",bS:"排回診和抽血",c:"衛教助手",cS:"英文＋中文",chk:"檢查員",chkS:"「你忘了抽血！」",back:"退回修正",gate:"護理師核准",home:"病人回家"}};
+const T="var(--teal)",I="var(--ink)",W="var(--warn)";
+function person(x,y,c){return `<circle cx="${x}" cy="${y-34}" r="15" fill="none" stroke="${c}" stroke-width="3"/><path d="M${x-24} ${y+10} q24 -40 48 0" fill="none" stroke="${c}" stroke-width="3"/>`}
+function txt(x,y,s,sz,c,w){return `<text x="${x}" y="${y}" text-anchor="middle" font-size="${sz}" fill="${c}" font-weight="${w||400}" font-family="Inter,'Noto Sans TC',sans-serif">${s}</text>`}
+function arrow(x1,y1,x2,y2,c,d){return `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="2.5" ${d?'stroke-dasharray="7 6"':''} marker-end="url(#ah)"/>`}
+function draw(id,t){
+let s=`<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="${T}"/></marker></defs>`;
+// charge nurse with clipboard
+s+=person(110,215,T)+`<rect x="128" y="190" width="22" height="28" rx="3" fill="none" stroke="${T}" stroke-width="2.5"/>`;
+s+=txt(110,255,t.lead,17,I,600)+txt(110,276,t.leadS,14,I);
+const rows=[[80,t.a,t.aS,"pill"],[215,t.b,t.bS,"cal"],[350,t.c,t.cS,"talk"]];
+rows.forEach(([y,n,sub,ic])=>{
+ s+=arrow(165,215,300,y,T);
+ let icon=ic=="pill"?`<rect x="318" y="${y-18}" width="22" height="34" rx="5" fill="none" stroke="${T}" stroke-width="2.5"/><line x1="318" y1="${y-6}" x2="340" y2="${y-6}" stroke="${T}" stroke-width="2.5"/>`
+ :ic=="cal"?`<rect x="314" y="${y-18}" width="30" height="30" rx="3" fill="none" stroke="${T}" stroke-width="2.5"/><line x1="314" y1="${y-8}" x2="344" y2="${y-8}" stroke="${T}" stroke-width="2.5"/>`
+ :`<path d="M314 ${y-16} h32 v22 h-18 l-8 8 v-8 h-6z" fill="none" stroke="${T}" stroke-width="2.5"/>`;
+ s+=icon+txt(430,y-2,n,16,I,600)+txt(430,y+18,sub,14,I);
+});
+// checker with magnifier
+s+=`<circle cx="615" cy="200" r="22" fill="none" stroke="${W}" stroke-width="3"/><line x1="631" y1="216" x2="650" y2="236" stroke="${W}" stroke-width="4"/>`;
+s+=txt(615,260,t.chk,17,I,600)+txt(615,281,t.chkS,14,W,600);
+[80,215,350].forEach(y=>s+=arrow(520,y,585,200,T));
+s+=`<path d="M590 225 Q520 300 540 230" fill="none" stroke="${W}" stroke-width="2.5" stroke-dasharray="6 5"/>`;
+s+=txt(615,312,t.back,13,W);
+// nurse gate + house
+s+=arrow(660,200,740,200,T)+person(775,200,T)+`<path d="M762 168 l8 8 l16 -18" fill="none" stroke="${T}" stroke-width="3"/>`;
+s+=txt(775,240,t.gate,15,I,600);
+s+=arrow(775,255,775,320,T,1);
+s+=`<path d="M745 365 L775 338 L805 365 V400 H745Z" fill="none" stroke="${T}" stroke-width="3"/><rect x="767" y="378" width="16" height="22" fill="none" stroke="${T}" stroke-width="2.5"/>`;
+s+=txt(690,395,t.home,15,I,600);
+document.getElementById(id).innerHTML=s;
+}
+draw("pic-en",L.en);draw("pic-zh",L.zh);
+}
+</script>
+</body>
+</html>
